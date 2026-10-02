@@ -1,0 +1,6 @@
+# macOS legt diese Datei in jedem Ordner an — gehoert nicht ins Repository
+.DS_Store
+._*
+
+# Papierkorb fuer Dateien, die ueber die Bruecke nicht geloescht werden koennen
+_to_delete/
