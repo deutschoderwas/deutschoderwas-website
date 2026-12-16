@@ -16,14 +16,23 @@
       "permanent": true
     },
     {
-      "source": "/:pfad((?!mini-kurs|logo\\.PNG|100fehlerbild\\.png).*)",
+      "source": "/:pfad((?!mini-kurs|logo\\.PNG|100fehlerbild\\.png|links(?:/|$)).+)",
       "destination": "https://www.deutschoderwas-club.de/",
       "permanent": true
-    },
+    }
+  ],
+  "rewrites": [
     {
       "source": "/",
-      "destination": "https://www.deutschoderwas-club.de/",
-      "permanent": true
+      "destination": "https://www.deutschoderwas-club.de/links/"
+    },
+    {
+      "source": "/links",
+      "destination": "https://www.deutschoderwas-club.de/links/"
+    },
+    {
+      "source": "/links/:pfad*",
+      "destination": "https://www.deutschoderwas-club.de/links/:pfad*"
     }
   ]
 }
